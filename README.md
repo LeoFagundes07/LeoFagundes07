@@ -9,6 +9,7 @@ Já administrei negócios próprios e hoje trabalho com Power BI, Power Apps e S
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
 | **DUO Negócios Imobiliários** | Site de imóveis com busca, simulador de financiamento e painel administrativo | React, TypeScript, FastAPI, MongoDB | [Site no ar](https://duo-imobiliaria.vercel.app) |
+| **Gestão de manutenção** | Relatório semanal automático, painel e aplicativo de solicitações, com dados fictícios | Python, Excel, Power BI, Power Apps | [Código](https://github.com/LeoFagundes07/gestao-de-manutencao) |
 | **Gestão de pedidos** | O mesmo problema de gestão em várias ferramentas, com painel web, análise em SQL e processo no Salesforce funcionando | JavaScript, Python, SQL, Power BI, Power Platform, Salesforce | [Painel](https://portifolio-three-gray.vercel.app/painel/) e [código](https://github.com/LeoFagundes07/gestao-de-pedidos) |
 | **Corretora Anne Carvalho** | Catálogo de imóveis, captação de contatos e painel administrativo | React, TypeScript, FastAPI, MongoDB | [Código](https://github.com/LeoFagundes07/Corretora) |
 
