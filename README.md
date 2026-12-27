@@ -9,7 +9,7 @@ Já administrei negócios próprios e hoje trabalho com Power BI, Power Apps e S
 | Projeto | O que é | Tecnologias | Acesso |
 |---|---|---|---|
 | **DUO Negócios Imobiliários** | Site de imóveis com busca, simulador de financiamento e painel administrativo | React, TypeScript, FastAPI, MongoDB | [Site no ar](https://duo-imobiliaria.vercel.app) |
-| **Gestão de pedidos** | O mesmo problema de gestão em várias ferramentas, com painel web e análise em SQL prontos | JavaScript, Python, SQL, Power BI, Power Platform, Salesforce | [Painel](https://portifolio-three-gray.vercel.app/painel/) e [código](https://github.com/LeoFagundes07/gestao-de-pedidos) |
+| **Gestão de pedidos** | O mesmo problema de gestão em várias ferramentas, com painel web, análise em SQL e processo no Salesforce funcionando | JavaScript, Python, SQL, Power BI, Power Platform, Salesforce | [Painel](https://portifolio-three-gray.vercel.app/painel/) e [código](https://github.com/LeoFagundes07/gestao-de-pedidos) |
 | **Corretora Anne Carvalho** | Catálogo de imóveis, captação de contatos e painel administrativo | React, TypeScript, FastAPI, MongoDB | [Código](https://github.com/LeoFagundes07/Corretora) |
 
 Uso ferramentas de inteligência artificial no desenvolvimento destes projetos.
@@ -18,7 +18,23 @@ Uso ferramentas de inteligência artificial no desenvolvimento destes projetos.
 
 - **Dados e processos:** Power BI, Excel, Power Apps, Power Automate, SharePoint
 - **Web:** HTML, CSS, JavaScript, noções de Python e SQL
-- **Salesforce:** Agentblazer Innovator 2025, superbadges Agentforce Service e Prompt Builder Templates
+- **Salesforce:** objetos, regras de validação, Flow Builder e relatórios
+
+## Formação e cursos
+
+**Análise e Desenvolvimento de Sistemas, Anhanguera** (em andamento). Entre as disciplinas concluídas:
+
+- **Análise e projeto:** Análise e Modelagem de Sistemas, Análise Orientada a Objetos, Engenharia de Software
+- **Dados:** Modelagem de Dados
+- **Programação:** Algoritmos e Programação Estruturada, Linguagem Orientada a Objetos, Desenvolvimento em JavaScript, Programação Web
+- **Qualidade e infraestrutura:** Qualidade e Automação de Testes, Computação em Nuvem, Sistemas Operacionais
+
+**Cursos e credenciais**
+
+- **Salesforce Trailhead:** Agentblazer Innovator 2025, superbadges Agentforce Service e Prompt Builder Templates
+- **Udemy:** Administrador Salesforce
+- **Alura:** Engenharia de Prompt, HTML e CSS, Lógica de programação com JavaScript
+- **Alfahelix:** Introdução ao Python
 
 ## Contato
 
