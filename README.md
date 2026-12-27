@@ -1,5 +1,3 @@
-![Banner Leonardo Fagundes](Gemini_Generated_Image_aittreaittreaitt.png)
-
 # Leonardo Fagundes
 
 **Gestão, análise de dados e sistemas**
