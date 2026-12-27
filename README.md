@@ -20,7 +20,7 @@ Construo estes projetos com inteligência artificial: defino o problema, as regr
 - **Dados e processos:** Power BI, Excel, Power Apps, Power Automate, SharePoint
 - **Web:** HTML, CSS, JavaScript, noções de Python e SQL
 - **IA aplicada:** engenharia de prompt, automação de relatórios e criação de projetos com IA
-- **Salesforce:** objetos, regras de validação, Flow Builder e relatórios
+- **Salesforce:** objetos, regras de validação, Flow Builder, relatórios e painéis
 
 ## Formação e cursos
 
