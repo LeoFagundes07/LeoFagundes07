@@ -13,12 +13,13 @@ Já administrei negócios próprios e hoje trabalho com Power BI, Power Apps e S
 | **Gestão de pedidos** | O mesmo problema de gestão em várias ferramentas, com painel web, análise em SQL e processo no Salesforce funcionando | JavaScript, Python, SQL, Power BI, Power Platform, Salesforce | [Painel](https://portifolio-three-gray.vercel.app/painel/) e [código](https://github.com/LeoFagundes07/gestao-de-pedidos) |
 | **Corretora Anne Carvalho** | Catálogo de imóveis, captação de contatos e painel administrativo | React, TypeScript, FastAPI, MongoDB | [Código](https://github.com/LeoFagundes07/Corretora) |
 
-Uso ferramentas de inteligência artificial no desenvolvimento destes projetos.
+Construo estes projetos com inteligência artificial: defino o problema, as regras e o padrão, oriento a ferramenta e confiro o resultado.
 
 ## Conhecimentos
 
 - **Dados e processos:** Power BI, Excel, Power Apps, Power Automate, SharePoint
 - **Web:** HTML, CSS, JavaScript, noções de Python e SQL
+- **IA aplicada:** engenharia de prompt, automação de relatórios e criação de projetos com IA
 - **Salesforce:** objetos, regras de validação, Flow Builder e relatórios
 
 ## Formação e cursos
